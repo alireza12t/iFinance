@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+.build/
+Pods/
+
+# Dependencies and environments
+node_modules/
+venv/
+.venv/
+
+# Secrets
+.env
+.env.*
+*.p8
+*.p12
+*.pem
+*.key
+*.cer
+*.mobileprovision
+
+# Local databases
+*.realm
+*.realm.*

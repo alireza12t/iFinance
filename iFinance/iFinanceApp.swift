@@ -6,12 +6,15 @@
 //
 
 import SwiftUI
+import RealmSwift
 
 @main
-struct iFinanceApp: App {
+struct iFinanceApp: SwiftUI.App {
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environment(\.realmConfiguration, Realm.Configuration.defaultConfiguration)
         }
     }
 }
+

@@ -14,6 +14,25 @@
 		BB6F6FAA2C1CFDB100F8D739 /* iFinanceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB6F6FA92C1CFDB100F8D739 /* iFinanceTests.swift */; };
 		BB6F6FB42C1CFDB100F8D739 /* iFinanceUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB6F6FB32C1CFDB100F8D739 /* iFinanceUITests.swift */; };
 		BB6F6FB62C1CFDB100F8D739 /* iFinanceUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB6F6FB52C1CFDB100F8D739 /* iFinanceUITestsLaunchTests.swift */; };
+		BB6F6FC62C1CFEFE00F8D739 /* RealmSwift in Frameworks */ = {isa = PBXBuildFile; productRef = BB6F6FC52C1CFEFE00F8D739 /* RealmSwift */; };
+		BB6F6FD92C1CFF5600F8D739 /* TransactionFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB6F6FD52C1CFF5600F8D739 /* TransactionFormView.swift */; };
+		BB6F6FDA2C1CFF5600F8D739 /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB6F6FC92C1CFF5600F8D739 /* PersistenceController.swift */; };
+		BB6F6FDB2C1CFF5600F8D739 /* TransactionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB6F6FD62C1CFF5600F8D739 /* TransactionsView.swift */; };
+		BB6F6FDC2C1CFF5600F8D739 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB6F6FD32C1CFF5600F8D739 /* SettingsView.swift */; };
+		BB6F6FDD2C1CFF5600F8D739 /* AddAccountView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB6F6FCE2C1CFF5600F8D739 /* AddAccountView.swift */; };
+		BB6F6FDE2C1CFF5600F8D739 /* Bank.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB6F6FC82C1CFF5600F8D739 /* Bank.swift */; };
+		BB6F6FE12C1CFF5600F8D739 /* AccountDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB6F6FCB2C1CFF5600F8D739 /* AccountDetailView.swift */; };
+		BB6F6FE32C1CFF5600F8D739 /* AccountsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB6F6FCD2C1CFF5600F8D739 /* AccountsView.swift */; };
+		BB6F6FE42C1CFF5600F8D739 /* Account.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB6F6FC72C1CFF5600F8D739 /* Account.swift */; };
+		BB6F6FE52C1D01B600F8D739 /* RealmSwift in Embed Frameworks */ = {isa = PBXBuildFile; productRef = BB6F6FC52C1CFEFE00F8D739 /* RealmSwift */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		BB6F6FE82C1D032500F8D739 /* CustomModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB6F6FE72C1D032500F8D739 /* CustomModifier.swift */; };
+		BB6F6FEA2C1D057000F8D739 /* RealmWrapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB6F6FE92C1D057000F8D739 /* RealmWrapper.swift */; };
+		BB6F6FEC2C1D0B3200F8D739 /* SummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB6F6FEB2C1D0B3200F8D739 /* SummaryView.swift */; };
+		BB6F6FF02C1D0FDC00F8D739 /* Investment.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB6F6FEF2C1D0FDC00F8D739 /* Investment.swift */; };
+		BB6F6FF32C1E6F5B00F8D739 /* NumberFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB6F6FF22C1E6F5B00F8D739 /* NumberFormatter.swift */; };
+		BB6F6FF52C1E6FB100F8D739 /* CreditCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB6F6FF42C1E6FB100F8D739 /* CreditCard.swift */; };
+		BB6F6FF72C1E72B500F8D739 /* Transaction.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB6F6FF62C1E72B500F8D739 /* Transaction.swift */; };
+		BB6F6FFD2C1E755500F8D739 /* CustomTabBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB6F6FFC2C1E755500F8D739 /* CustomTabBarView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -33,6 +52,20 @@
 		};
 /* End PBXContainerItemProxy section */
 
+/* Begin PBXCopyFilesBuildPhase section */
+		BB6F6FE62C1D01B600F8D739 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				BB6F6FE52C1D01B600F8D739 /* RealmSwift in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		BB6F6F952C1CFDAF00F8D739 /* iFinance.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iFinance.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		BB6F6F982C1CFDAF00F8D739 /* iFinanceApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iFinanceApp.swift; sourceTree = "<group>"; };
@@ -44,6 +77,23 @@
 		BB6F6FAF2C1CFDB100F8D739 /* iFinanceUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = iFinanceUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		BB6F6FB32C1CFDB100F8D739 /* iFinanceUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iFinanceUITests.swift; sourceTree = "<group>"; };
 		BB6F6FB52C1CFDB100F8D739 /* iFinanceUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iFinanceUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		BB6F6FC72C1CFF5600F8D739 /* Account.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Account.swift; sourceTree = "<group>"; };
+		BB6F6FC82C1CFF5600F8D739 /* Bank.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bank.swift; sourceTree = "<group>"; };
+		BB6F6FC92C1CFF5600F8D739 /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
+		BB6F6FCB2C1CFF5600F8D739 /* AccountDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountDetailView.swift; sourceTree = "<group>"; };
+		BB6F6FCD2C1CFF5600F8D739 /* AccountsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountsView.swift; sourceTree = "<group>"; };
+		BB6F6FCE2C1CFF5600F8D739 /* AddAccountView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddAccountView.swift; sourceTree = "<group>"; };
+		BB6F6FD32C1CFF5600F8D739 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		BB6F6FD52C1CFF5600F8D739 /* TransactionFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionFormView.swift; sourceTree = "<group>"; };
+		BB6F6FD62C1CFF5600F8D739 /* TransactionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionsView.swift; sourceTree = "<group>"; };
+		BB6F6FE72C1D032500F8D739 /* CustomModifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomModifier.swift; sourceTree = "<group>"; };
+		BB6F6FE92C1D057000F8D739 /* RealmWrapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealmWrapper.swift; sourceTree = "<group>"; };
+		BB6F6FEB2C1D0B3200F8D739 /* SummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SummaryView.swift; sourceTree = "<group>"; };
+		BB6F6FEF2C1D0FDC00F8D739 /* Investment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Investment.swift; sourceTree = "<group>"; };
+		BB6F6FF22C1E6F5B00F8D739 /* NumberFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NumberFormatter.swift; sourceTree = "<group>"; };
+		BB6F6FF42C1E6FB100F8D739 /* CreditCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreditCard.swift; sourceTree = "<group>"; };
+		BB6F6FF62C1E72B500F8D739 /* Transaction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transaction.swift; sourceTree = "<group>"; };
+		BB6F6FFC2C1E755500F8D739 /* CustomTabBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomTabBarView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -51,6 +101,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BB6F6FC62C1CFEFE00F8D739 /* RealmSwift in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -97,6 +148,9 @@
 				BB6F6F982C1CFDAF00F8D739 /* iFinanceApp.swift */,
 				BB6F6F9A2C1CFDAF00F8D739 /* ContentView.swift */,
 				BB6F6F9C2C1CFDB100F8D739 /* Assets.xcassets */,
+				BB6F6FF12C1E6F4800F8D739 /* Extensions */,
+				BB6F6FCA2C1CFF5600F8D739 /* Model & Datavase */,
+				BB6F6FD82C1CFF5600F8D739 /* Views */,
 				BB6F6F9E2C1CFDB100F8D739 /* Preview Content */,
 			);
 			path = iFinance;
@@ -127,6 +181,76 @@
 			path = iFinanceUITests;
 			sourceTree = "<group>";
 		};
+		BB6F6FCA2C1CFF5600F8D739 /* Model & Datavase */ = {
+			isa = PBXGroup;
+			children = (
+				BB6F6FC92C1CFF5600F8D739 /* PersistenceController.swift */,
+				BB6F6FC72C1CFF5600F8D739 /* Account.swift */,
+				BB6F6FF42C1E6FB100F8D739 /* CreditCard.swift */,
+				BB6F6FC82C1CFF5600F8D739 /* Bank.swift */,
+				BB6F6FE92C1D057000F8D739 /* RealmWrapper.swift */,
+				BB6F6FEF2C1D0FDC00F8D739 /* Investment.swift */,
+				BB6F6FF62C1E72B500F8D739 /* Transaction.swift */,
+			);
+			path = "Model & Datavase";
+			sourceTree = "<group>";
+		};
+		BB6F6FD02C1CFF5600F8D739 /* Accounts */ = {
+			isa = PBXGroup;
+			children = (
+				BB6F6FCB2C1CFF5600F8D739 /* AccountDetailView.swift */,
+				BB6F6FCD2C1CFF5600F8D739 /* AccountsView.swift */,
+				BB6F6FCE2C1CFF5600F8D739 /* AddAccountView.swift */,
+			);
+			path = Accounts;
+			sourceTree = "<group>";
+		};
+		BB6F6FD22C1CFF5600F8D739 /* Custom Views */ = {
+			isa = PBXGroup;
+			children = (
+				BB6F6FE72C1D032500F8D739 /* CustomModifier.swift */,
+				BB6F6FFC2C1E755500F8D739 /* CustomTabBarView.swift */,
+			);
+			path = "Custom Views";
+			sourceTree = "<group>";
+		};
+		BB6F6FD42C1CFF5600F8D739 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				BB6F6FD32C1CFF5600F8D739 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		BB6F6FD72C1CFF5600F8D739 /* Transactions */ = {
+			isa = PBXGroup;
+			children = (
+				BB6F6FD52C1CFF5600F8D739 /* TransactionFormView.swift */,
+				BB6F6FD62C1CFF5600F8D739 /* TransactionsView.swift */,
+			);
+			path = Transactions;
+			sourceTree = "<group>";
+		};
+		BB6F6FD82C1CFF5600F8D739 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				BB6F6FD22C1CFF5600F8D739 /* Custom Views */,
+				BB6F6FD02C1CFF5600F8D739 /* Accounts */,
+				BB6F6FD42C1CFF5600F8D739 /* Settings */,
+				BB6F6FD72C1CFF5600F8D739 /* Transactions */,
+				BB6F6FEB2C1D0B3200F8D739 /* SummaryView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		BB6F6FF12C1E6F4800F8D739 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				BB6F6FF22C1E6F5B00F8D739 /* NumberFormatter.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -137,12 +261,16 @@
 				BB6F6F912C1CFDAF00F8D739 /* Sources */,
 				BB6F6F922C1CFDAF00F8D739 /* Frameworks */,
 				BB6F6F932C1CFDAF00F8D739 /* Resources */,
+				BB6F6FE62C1D01B600F8D739 /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = iFinance;
+			packageProductDependencies = (
+				BB6F6FC52C1CFEFE00F8D739 /* RealmSwift */,
+			);
 			productName = iFinance;
 			productReference = BB6F6F952C1CFDAF00F8D739 /* iFinance.app */;
 			productType = "com.apple.product-type.application";
@@ -215,6 +343,9 @@
 				Base,
 			);
 			mainGroup = BB6F6F8C2C1CFDAF00F8D739;
+			packageReferences = (
+				BB6F6FC42C1CFEFE00F8D739 /* XCRemoteSwiftPackageReference "realm-swift" */,
+			);
 			productRefGroup = BB6F6F962C1CFDAF00F8D739 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -257,6 +388,23 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BB6F6FD92C1CFF5600F8D739 /* TransactionFormView.swift in Sources */,
+				BB6F6FE82C1D032500F8D739 /* CustomModifier.swift in Sources */,
+				BB6F6FEC2C1D0B3200F8D739 /* SummaryView.swift in Sources */,
+				BB6F6FDA2C1CFF5600F8D739 /* PersistenceController.swift in Sources */,
+				BB6F6FF32C1E6F5B00F8D739 /* NumberFormatter.swift in Sources */,
+				BB6F6FDB2C1CFF5600F8D739 /* TransactionsView.swift in Sources */,
+				BB6F6FDC2C1CFF5600F8D739 /* SettingsView.swift in Sources */,
+				BB6F6FF02C1D0FDC00F8D739 /* Investment.swift in Sources */,
+				BB6F6FDD2C1CFF5600F8D739 /* AddAccountView.swift in Sources */,
+				BB6F6FDE2C1CFF5600F8D739 /* Bank.swift in Sources */,
+				BB6F6FF72C1E72B500F8D739 /* Transaction.swift in Sources */,
+				BB6F6FFD2C1E755500F8D739 /* CustomTabBarView.swift in Sources */,
+				BB6F6FE12C1CFF5600F8D739 /* AccountDetailView.swift in Sources */,
+				BB6F6FF52C1E6FB100F8D739 /* CreditCard.swift in Sources */,
+				BB6F6FE32C1CFF5600F8D739 /* AccountsView.swift in Sources */,
+				BB6F6FE42C1CFF5600F8D739 /* Account.swift in Sources */,
+				BB6F6FEA2C1D057000F8D739 /* RealmWrapper.swift in Sources */,
 				BB6F6F9B2C1CFDAF00F8D739 /* ContentView.swift in Sources */,
 				BB6F6F992C1CFDAF00F8D739 /* iFinanceApp.swift in Sources */,
 			);
@@ -584,6 +732,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		BB6F6FC42C1CFEFE00F8D739 /* XCRemoteSwiftPackageReference "realm-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/realm/realm-swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 10.51.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		BB6F6FC52C1CFEFE00F8D739 /* RealmSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB6F6FC42C1CFEFE00F8D739 /* XCRemoteSwiftPackageReference "realm-swift" */;
+			productName = RealmSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = BB6F6F8D2C1CFDAF00F8D739 /* Project object */;
 }
